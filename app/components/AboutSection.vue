@@ -16,6 +16,7 @@ import { education, jobs, skillGroups } from '~/data/portfolio'
           Stockfleths. Jeg tok høyere fagskoleutdanning i frontend-utvikling på Noroff og har jobbet som utvikler siden 2023.
         </p>
         <p>Jeg er oppvokst i Sverige og bor i Moss. På fritiden seiler jeg, klatrer og danser ballett, og om vinteren går jeg langrenn.</p>
+        <SkiStrip class="ski" />
 
         <h3 class="sub">Erfaring</h3>
         <ul class="jobs">
@@ -64,6 +65,11 @@ import { education, jobs, skillGroups } from '~/data/portfolio'
   margin: 0 0 16px;
   max-width: 60ch;
   color: var(--muted);
+}
+
+.ski {
+  max-width: 60ch;
+  margin-top: -8px;
 }
 
 .sub {

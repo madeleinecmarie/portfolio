@@ -52,7 +52,7 @@
   position: absolute;
   bottom: 9px;
   left: -80px;
-  animation: glide 20s linear infinite;
+  animation: glide 12s linear infinite;
 }
 
 .skier {
