@@ -6,6 +6,7 @@
       <SailingStrip />
       <WorkSection />
       <ProjectsSection />
+      <SkiStrip />
       <AboutSection />
       <ContactSection />
     </main>

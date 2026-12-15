@@ -15,7 +15,7 @@ import { education, jobs, skillGroups } from '~/data/portfolio'
           Før jeg begynte å kode, jobbet jeg i butikk og kafé i mange år, blant annet som avdelingsleder på
           Stockfleths. Jeg tok høyere fagskoleutdanning i frontend-utvikling på Noroff og har jobbet som utvikler siden 2023.
         </p>
-        <p>Jeg er oppvokst i Sverige og bor i Moss. På fritiden seiler jeg, klatrer og danser ballett.</p>
+        <p>Jeg er oppvokst i Sverige og bor i Moss. På fritiden seiler jeg, klatrer, går langrenn og danser ballett.</p>
 
         <h3 class="sub">Erfaring</h3>
         <ul class="jobs">

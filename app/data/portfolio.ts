@@ -79,7 +79,8 @@ export const jobs: Job[] = [
   { place: 'Swix', role: 'Butikkmedarbeider', period: '2023' },
   { place: 'Lee & Wrangler', role: 'Ekstrahjelp', period: '2020 – 2023' },
   { place: 'Stockfleths', role: 'Barista, assisterende avdelingsleder og avdelingsleder, og tillitsvalgt', period: '2015 – 2023' },
-  { place: 'Bik Bok og Wayne’s Coffee', role: 'Butikk og café', period: '2013 – 2015' },
+  { place: 'Wayne’s Coffee', role: 'Kafémedarbeider', period: '2015' },
+  { place: 'Bik Bok', role: 'Butikkmedarbeider', period: '2013 – 2015' },
 ]
 
 export const education: Job[] = [
