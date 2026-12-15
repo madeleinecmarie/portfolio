@@ -12,7 +12,6 @@ export interface StudyProject {
   description: string
   image: string
   liveUrl: string
-  repoUrl: string
   tags: string[]
 }
 

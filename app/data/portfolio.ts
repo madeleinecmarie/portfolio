@@ -52,7 +52,6 @@ export const studyProjects: StudyProject[] = [
     description: 'Bookingside for hoteller, B&B og leiligheter i Stavanger.',
     image: '/projects/holidaze.png',
     liveUrl: 'https://dazzling-medovik-426cf6.netlify.app/',
-    repoUrl: 'https://github.com/madeleinecmarie/project-exam-2-madeleine-bergvik',
     tags: [],
   },
   {
@@ -62,7 +61,6 @@ export const studyProjects: StudyProject[] = [
     description: 'Nettbutikk for vegansk sminke som ikke er testet på dyr.',
     image: '/projects/ili.png',
     liveUrl: 'https://keen-kirch-bf42aa.netlify.app/',
-    repoUrl: 'https://github.com/madeleinecmarie/madeleinebergvik-semesterproject',
     tags: [],
   },
 ]
@@ -92,7 +90,6 @@ export const contactLinks: ContactLink[] = [
   { label: 'E-post', value: 'madeleinebergvik@gmail.com', href: 'mailto:madeleinebergvik@gmail.com' },
   { label: 'Telefon', value: '+47 463 17 018', href: 'tel:+4746317018' },
   { label: 'LinkedIn', value: 'linkedin.com/in/madeleine-bergvik', href: 'https://www.linkedin.com/in/madeleine-bergvik-276b6b20a' },
-  { label: 'GitHub', value: 'github.com/madeleinecmarie', href: 'https://github.com/madeleinecmarie' },
 ]
 
 export const weekPlanSlides: ShowcaseSlide[] = [

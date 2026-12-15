@@ -8,8 +8,7 @@ import { studyProjects } from '~/data/portfolio'
       <p class="eyebrow">Prosjekter</p>
       <h2 class="section-title">Fra studietiden på Noroff</h2>
       <p class="section-lead">
-        To prosjekter fra Noroff: en bookingside for overnatting og en nettbutikk. Du kan åpne hvert prosjekt og se
-        koden på GitHub.
+        To prosjekter fra Noroff: en bookingside for overnatting og en nettbutikk. Klikk for å åpne nettsidene.
       </p>
 
       <ul class="grid">

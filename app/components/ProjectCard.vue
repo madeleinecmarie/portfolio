@@ -18,7 +18,6 @@ defineProps<{ project: StudyProject }>()
       </ul>
       <div class="links">
         <a :href="project.liveUrl" target="_blank" rel="noopener">Se siden</a>
-        <a :href="project.repoUrl" target="_blank" rel="noopener">Kode på GitHub</a>
       </div>
     </div>
   </article>
