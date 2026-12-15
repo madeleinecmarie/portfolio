@@ -19,9 +19,9 @@ const wavePath = (() => {
         <p class="eyebrow">Frontend-utvikler · Moss</p>
         <h1 class="title">Hei, jeg er Madeleine.</h1>
         <p class="lead">
-          Jeg har over tre års erfaring med Vue, Nuxt og TypeScript, og trives best når jeg får gjøre en skisse om til
-          noe som fungerer godt for den som bruker det. Jeg er opptatt av at det jeg lager er sikkert, gjennomtenkt og
-          godt å bruke.
+          Jeg har 3,5 års erfaring med Vue, Nuxt og TypeScript, og trives best når jeg får gjøre en skisse om til noe
+          som fungerer godt for den som bruker det. Jeg bruker Claude Code daglig, og er opptatt av at det jeg lager er
+          sikkert, gjennomtenkt og godt å bruke.
         </p>
         <div class="actions">
           <a class="button button-primary" href="#prosjekter">Se prosjektene</a>

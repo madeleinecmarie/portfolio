@@ -12,7 +12,7 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            'Frontend-utvikler med over tre års erfaring i Vue, Nuxt og TypeScript. Portefølje med arbeid fra Seebrite og prosjekter fra studietiden.',
+            'Frontend-utvikler med 3,5 års erfaring i Vue, Nuxt og TypeScript. Portefølje med arbeid fra Seebrite og prosjekter fra studietiden.',
         },
         { name: 'theme-color', content: '#24587A' },
       ],

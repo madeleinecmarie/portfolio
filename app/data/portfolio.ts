@@ -13,33 +13,34 @@ export const workCases: WorkCase[] = [
     tags: ['Vue 3', 'Pinia', 'Vuetify'],
   },
   {
+    title: 'Ukeplan, feed og page builder',
+    summary: 'Funksjoner butikkene bruker hver dag, med et øye for detaljene.',
+    points: [
+      'Videreutviklet ukeplanen der butikkene planlegger og fordeler daglige oppgaver, med rask tilgang fra mobilen',
+      'Bygget sosial feed, butikkbesøk, medarbeider- og kundeundersøkelser og en page builder med widgets',
+      'Fargetemaer for kjedene, animasjoner og flerspråklige løsninger (norsk, engelsk, svensk)',
+    ],
+    tags: ['Vue 3', 'Vite', 'Vuetify', 'i18n'],
+  },
+  {
     title: 'Adminløsningene',
     summary: 'Hadde ansvaret for adminløsningen kjedene bruker til å styre plattformen, og for kundeadministrasjonen der nye kunder settes opp.',
     points: [
       'Brukere, roller og rollesett, organisasjonshierarki og systemparametere',
-      'Nye funksjoner, vedlikehold og oppgradering til Nuxt 4',
+      'Nye funksjoner, vedlikehold, sikkerhet og oppgradering til Nuxt 4',
       'Kundeadministrasjon: innlogging, SMS-avsender og client secrets for hver kunde',
     ],
     tags: ['Nuxt 4', 'Vue 3', 'TypeScript', 'PrimeVue', 'AG Grid'],
   },
   {
-    title: 'Sikkerhet og kvalitet',
-    summary: 'Gjorde appen tryggere for innhold som brukere og administratorer skriver.',
+    title: 'Kvalitet, sikkerhet og KI',
+    summary: 'Gjorde appen tryggere, og brukte KI for å jobbe raskere og tryggere.',
     points: [
-      'XSS-beskyttelse og sanering av brukerinnhold',
-      'Passord og API-nøkler holdt utenfor koden som sendes til nettleseren',
-      'Enhetstester med Vitest',
+      'Brukte Claude Code daglig, med egne arbeidsflyter for kodegjennomgang og XSS-sjekk før merge',
+      'XSS-beskyttelse og sanering av brukerinnhold, og passord og API-nøkler holdt utenfor koden som sendes til nettleseren',
+      'Oppdaterte avhengigheter etter sikkerhetsrevisjoner, skrev enhetstester og deltok i kodegjennomgang',
     ],
-    tags: ['DOMPurify', 'Vitest', 'Code review'],
-  },
-  {
-    title: 'Ukeplan, feed og page builder',
-    summary: 'Funksjoner butikkene bruker hver dag, med et øye for detaljene.',
-    points: [
-      'Videreutviklet ukeplanen, sosial feed og page builder med widgets',
-      'Fargetemaer for kjedene og animasjoner',
-    ],
-    tags: ['Vue 3', 'Vite', 'i18n'],
+    tags: ['Claude Code', 'DOMPurify', 'Vitest', 'Azure DevOps'],
   },
 ]
 
@@ -119,15 +120,17 @@ export const studyProjects: StudyProject[] = [
 export const skillGroups: SkillGroup[] = [
   { label: 'Språk og rammeverk', items: ['TypeScript', 'JavaScript', 'Vue 3', 'Nuxt', 'React', 'Next.js', 'HTML', 'CSS/SCSS'] },
   { label: 'UI-biblioteker', items: ['Vuetify', 'PrimeVue', 'AG Grid', 'Tailwind CSS', 'Bootstrap'] },
-  { label: 'Kvalitet og sikkerhet', items: ['Vitest', 'ESLint', 'Prettier', 'Websikkerhet (XSS)', 'Code review'] },
-  { label: 'Verktøy', items: ['Git', 'Azure DevOps', 'Vite', 'pnpm', 'Figma', 'Claude Code'] },
+  { label: 'Kvalitet og sikkerhet', items: ['Vitest', 'ESLint', 'Prettier', 'Websikkerhet (XSS)', 'Kodegjennomgang'] },
+  { label: 'KI i utviklingen', items: ['Claude Code (daglig)', 'Egne arbeidsflyter for kodegjennomgang', 'Prototyping'] },
+  { label: 'Verktøy', items: ['Git', 'Azure DevOps', 'Vite', 'pnpm', 'Figma', 'Adobe XD'] },
+  { label: 'Annet', items: ['REST API', 'Azure AD B2C', 'Rollebasert tilgangsstyring', 'i18n', 'UI/UX-design'] },
 ]
 
 export const jobs: Job[] = [
   { place: 'Seebrite', role: 'Frontend-utvikler', period: '2023 – i dag' },
   { place: 'Swix', role: 'Butikkmedarbeider', period: '2023' },
   { place: 'Lee & Wrangler', role: 'Ekstrahjelp', period: '2020 – 2023' },
-  { place: 'Stockfleths', role: 'Barista, assisterende avdelingsleder og avdelingsleder', period: '2015 – 2023' },
+  { place: 'Stockfleths', role: 'Barista, assisterende avdelingsleder og avdelingsleder, og tillitsvalgt', period: '2015 – 2023' },
   { place: 'Bik Bok og Wayne’s Coffee', role: 'Butikk og café', period: '2013 – 2015' },
 ]
 
@@ -138,8 +141,8 @@ export const education: Job[] = [
 export const contactLinks: ContactLink[] = [
   { label: 'E-post', value: 'madeleinebergvik@gmail.com', href: 'mailto:madeleinebergvik@gmail.com' },
   { label: 'Telefon', value: '+47 463 17 018', href: 'tel:+4746317018' },
-  { label: 'LinkedIn', value: 'Madeleine Bergvik', href: 'https://www.linkedin.com/in/madeleine-bergvik-276b6b20a' },
-  { label: 'GitHub', value: 'madeleinecmarie', href: 'https://github.com/madeleinecmarie' },
+  { label: 'LinkedIn', value: 'linkedin.com/in/madeleine-bergvik', href: 'https://www.linkedin.com/in/madeleine-bergvik-276b6b20a' },
+  { label: 'GitHub', value: 'github.com/madeleinecmarie', href: 'https://github.com/madeleinecmarie' },
 ]
 
 export const weekPlanSlides: ShowcaseSlide[] = [
